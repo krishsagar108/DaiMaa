@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DaiMaa | Care for the ones who matter</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="shortcut icon" href="/assets/logo-2.png" type="image/x-icon">
+  </head>
+  <body>
+    <header class="site-header">
+      <button class="brand" id="home-button" aria-label="DaiMaa home">
+        <span class="icon"><img src="/assets/logo-2.png" alt="" /></span><span>DaiMaa</span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-nav="Home">Home</button>
+        <button class="nav-item" data-nav="Find care">Find care</button>
+        <button class="nav-item" data-nav="Bookings">Bookings</button>
+        <button class="nav-item" data-nav="Family care">Family care</button>
+      </nav>
+      <div class="account-actions">
+        <button class="support"><img src="/assets/4ef8f.svg" alt="" />Support</button>
+        <button class="notification" aria-label="Notifications">
+          <img src="/assets/5567d.svg" alt="" />
+        </button>
+        <div class="menu-wrap">
+          <button class="account-button" id="account-button" aria-expanded="false">
+            <span class="avatar">A</span><span class="account-name">Ananya</span>
+            <span class="chevron"><img src="/assets/14b55.svg" alt="" /></span>
+          </button>
+          <div class="dropdown" id="account-menu" hidden>
+            <button>Profile</button><button>Care preferences</button><button>Sign out</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="welcome-row">
+        <p>Good morning, Ananya</p>
+        <div class="menu-wrap">
+          <button class="location-button" id="location-button" aria-expanded="false">
+            <span class="location-icon"><img src="/assets/546ac.svg" alt="" /></span>
+            <span class="location-label">Indiranagar, Bengaluru</span>
+            <span class="chevron"><img src="/assets/14b55.svg" alt="" /></span>
+          </button>
+          <div class="dropdown location-menu" id="location-menu" hidden>
+            <button>Indiranagar, Bengaluru</button><button>Koramangala, Bengaluru</button>
+            <button>Jayanagar, Bengaluru</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">FAMILY CARE &amp; DOMESTIC SERVICES</p>
+          <h1>Care for the ones<br />who matter.</h1>
+          <p class="hero-description">
+            Trusted help for your family and home. Find a care partner who fits your routine, while
+            you’re at work.
+          </p>
+          <form class="search-form" id="search-form">
+            <span class="search-icon"><img src="/assets/b830c.svg" alt="" /></span>
+            <input id="search-input" type="search" placeholder="What kind of help do you need?" />
+            <button type="submit" class="primary-button">
+              <span>Find care</span
+              ><span class="arrow"><img src="/assets/b7b8f.svg" alt="" /></span>
+            </button>
+          </form>
+          <div class="trust">
+            <span><img src="/assets/bcc29.svg" alt="" /></span>
+            <p>Clear caregiver checks. Transparent prices. Human support.</p>
+          </div>
+        </div>
+
+        <button class="story-card" id="story-card">
+          <span class="story-image"
+            ><img
+              src="/assets/114df.png"
+              alt="A caregiver and an older woman looking through a photo album together"
+          /></span>
+          <span class="story-content">
+            <span
+              ><strong>A little help. A lot of heart.</strong
+              ><small>Thoughtful support, while you’re at work.</small></span
+            >
+            <img src="/assets/08ba7.svg" alt="" />
+          </span>
+        </button>
+      </section>
+
+      <section class="services-section" id="services">
+        <div class="section-heading">
+          <h2>How can we help?</h2>
+          <button id="explore-all">Explore all services →</button>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+        <p class="empty-state" id="empty-state" hidden></p>
+      </section>
+
+      <section class="care-overview" id="booking">
+        <div class="visit-column">
+          <div class="section-heading">
+            <h2>Your next visit</h2>
+            <button>All bookings →</button>
+          </div>
+          <div class="booking-card">
+            <div class="visit-overview">
+              <img class="caregiver" src="/assets/45320.png" alt="Asha Rao" />
+              <div class="visit-details">
+                <strong>Asha Rao · Elderly care</strong><span>Tomorrow, 28 Oct · 9 am–1 pm</span>
+              </div>
+              <strong class="confirmed"><small>●</small> Confirmed</strong>
+            </div>
+            <hr />
+            <div class="booking-actions">
+              <p>We’ll remind you before the visit.</p>
+              <button class="outline-button" id="manage-booking">Manage booking</button>
+            </div>
+            <div class="booking-menu" id="booking-menu" hidden>
+              <button>Message Asha</button><button>Reschedule</button><button>Visit details</button>
+            </div>
+          </div>
+        </div>
+        <div class="steps-column">
+          <h2>Good care, made simple</h2>
+          <div class="steps">
+            <div>
+              <strong>01</strong><b>Find your fit</b>
+              <p>Match time, skills and language.</p>
+            </div>
+            <div>
+              <strong>02</strong><b>Get to know them</b>
+              <p>Read checks, references and reviews.</p>
+            </div>
+            <div>
+              <strong>03</strong><b>Feel connected</b>
+              <p>Book a visit and receive family updates.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>DaiMaa&nbsp; · &nbsp;Care for the ones who matter.</p>
+      <div>
+        <button>Safety &amp; trust</button><button>Care terms</button><button>Privacy</button
+        ><button>Contact support</button>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
