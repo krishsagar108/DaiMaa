@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DaiMaa | Care for the ones who matter</title>
+    <link rel="stylesheet" href="find_care2.css">
+    <link rel="shortcut icon" href="/assets/logo-2.png" type="image/x-icon">
+    <style>
+        .nav-item{
+            text-decoration: none;
+        }
+        main{
+            gap: 20px;
+            padding: -1px 0px 0px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <button class="brand" id="home-button" aria-label="DaiMaa home">
+            <span class="icon"><img src="/assets/logo-2.png" alt="" /></span><span>DaiMaa</span>
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a class="nav-item" href="index.html" data-nav="Home">Home</a>
+            <button class="nav-item active" data-nav="Find care">Find care</button>
+            <button class="nav-item" data-nav="Bookings">Bookings</button>
+            <button class="nav-item" data-nav="Family care">Family care</button>
+        </nav>
+        <div class="account-actions">
+            <button class="support"><img src="/assets/4ef8f.svg" alt="" />Support</button>
+            <button class="notification" aria-label="Notifications">
+                <img src="/assets/5567d.svg" alt="" />
+            </button>
+            <div class="menu-wrap">
+                <button class="account-button" id="account-button" aria-expanded="false">
+                    <span class="avatar">A</span><span class="account-name">Ananya</span>
+                    <span class="chevron"><img src="/assets/14b55.svg" alt="" /></span>
+                </button>
+                <div class="dropdown" id="account-menu" hidden>
+                    <button>Profile</button><button>Care preferences</button><button>Sign out</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Heading -->
+        <section class="page-heading">
+            <span class="eyebrow">FIND YOUR CARE PARTNER</span>
+            <h1>A helping hand, nearby.</h1>
+            <p>Elderly care · Indiranagar, Bengaluru</p>
+        </section>
+
+        <div class="main-content">
+
+            <!-- Filters -->
+            <aside class="filters">
+                <div class="filter-heading">
+                    <h3>Your matching filters</h3>
+                    <button>Reset</button>
+                </div>
+
+                <div class="filter-group">
+                    <label>Location</label>
+                    <div class="input-box">
+                        Indiranagar, Bengaluru
+                        <span>◎</span>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Care category</label>
+                    <select>
+                        <option>Elderly care</option>
+                        <option>Babysitting</option>
+                        <option>Cooking</option>
+                        <option>Housekeeping</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Availability</label>
+                    <div class="input-box">
+                        28 Oct · 9 am–1 pm
+                        <span>▦</span>
+                    </div>
+                    <div class="pills">
+                        <button class="selected">Hourly</button>
+                        <button>Full day</button>
+                        <button>Recurring</button>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Experience</label>
+                    <select>
+                        <option>5+ years</option>
+                        <option>1+ years</option>
+                        <option>3+ years</option>
+                        <option>10+ years</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Language</label>
+                    <select>
+                        <option>Kannada</option>
+                        <option>English</option>
+                        <option>Hindi</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Hourly budget</label>
+                    <input type="range" min="200" max="500" value="350">
+                    <div class="budget">
+                        ₹200–₹350/hr
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Family ratings</label>
+                    <select>
+                        <option>4.5+ ★</option>
+                        <option>4.0+ ★</option>
+                        <option>3.5+ ★</option>
+                    </select>
+                </div>
+            </aside>
+
+            <!-- Results -->
+            <section class="results">
+
+                <div class="results-heading">
+                    <h3>12 care partners</h3>
+                    <div class="sort">
+                        Sort: Best match ↓
+                        <button>▣ Map view</button>
+                    </div>
+                </div>
+
+                <div class="active-filters">
+                    <span>28 Oct · 9 am–1 pm ×</span>
+                    <span>5+ years ×</span>
+                    <span>Kannada ×</span>
+                    <span>4.5+ ★ ×</span>
+                    <small>Matched to your care preferences</small>
+                </div>
+
+                <div class="cards-scroll">
+                <!-- Card 1 -->
+                <article class="care-card featured">
+                    <div class="featured-label">
+                        ✳ GREAT FIT FOR YOUR FAMILY
+                    </div>
+
+                    <div class="card-content">
+                        <img
+                            src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=200"
+                            alt="Asha Rao"
+                            class="profile-image"
+                        >
+
+                        <div class="profile-info">
+                            <div class="name-row">
+                                <h2>Asha Rao</h2>
+                                <span class="verified">◉ ID checked*</span>
+                            </div>
+
+                            <p>8 years experience · Kannada, Hindi</p>
+                            <p class="rating">★ 4.9 (42) &nbsp;·&nbsp; Companionship · Mobility support</p>
+                            <p class="availability">● Tomorrow, 9 am–1 pm &nbsp; 1.2 km away</p>
+                        </div>
+
+                        <div class="price-section">
+                            <button class="heart">♡</button>
+                            <h2>₹250 <small>/hr</small></h2>
+                            <p>before service fee</p>
+                            <button class="profile-btn filled">View profile</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="care-card">
+                    <div class="card-content">
+                        <img
+                            src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200"
+                            alt="Meera Nair"
+                            class="profile-image"
+                        >
+
+                        <div class="profile-info">
+                            <div class="name-row">
+                                <h2>Meera Nair</h2>
+                                <span class="verified">◉ ID checked*</span>
+                            </div>
+
+                            <p>6 years experience · Kannada, English</p>
+                            <p class="rating">★ 4.8 (31) &nbsp;·&nbsp; Daily routines · Meal assistance</p>
+                            <p class="availability">● Tomorrow, 9 am–1 pm &nbsp; 1.2 km away</p>
+                        </div>
+
+                        <div class="price-section">
+                            <button class="heart">♡</button>
+                            <h2>₹280 <small>/hr</small></h2>
+                            <p>before service fee</p>
+                            <button class="profile-btn">View profile</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="care-card">
+                    <div class="card-content">
+                        <img
+                            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200"
+                            alt="Sunita Devi"
+                            class="profile-image"
+                        >
+
+                        <div class="profile-info">
+                            <div class="name-row">
+                                <h2>Sunita Devi</h2>
+                                <span class="verified">◉ ID checked*</span>
+                            </div>
+
+                            <p>10 years experience · Hindi, Kannada</p>
+                            <p class="rating">★ 4.9 (56) &nbsp;·&nbsp; Personal care · Companionship</p>
+                            <p class="availability">● Tomorrow, 9 am–1 pm &nbsp; 1.2 km away</p>
+                        </div>
+
+                        <div class="price-section">
+                            <button class="heart">♡</button>
+                            <h2>₹300 <small>/hr</small></h2>
+                            <p>before service fee</p>
+                            <button class="profile-btn">View profile</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="care-card">
+                    <div class="card-content">
+                        <img
+                            src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=200"
+                            alt="Kavita Sharma"
+                            class="profile-image"
+                        >
+
+                        <div class="profile-info">
+                            <div class="name-row">
+                                <h2>Kavita Sharma</h2>
+                                <span class="verified">◉ ID checked*</span>
+                            </div>
+
+                            <p>7 years experience · Hindi, English</p>
+                            <p class="rating">★ 4.7 (38) &nbsp;·&nbsp; Personal care · Meal assistance</p>
+                            <p class="availability">● Tomorrow, 10 am–2 pm &nbsp; 2.1 km away</p>
+                        </div>
+
+                        <div class="price-section">
+                            <button class="heart">♡</button>
+                            <h2>₹270 <small>/hr</small></h2>
+                            <p>before service fee</p>
+                            <button class="profile-btn">View profile</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="care-card">
+                    <div class="card-content">
+                        <img
+                            src="https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?w=200"
+                            alt="Lakshmi Iyer"
+                            class="profile-image"
+                        >
+
+                        <div class="profile-info">
+                            <div class="name-row">
+                                <h2>Lakshmi Iyer</h2>
+                                <span class="verified">◉ ID checked*</span>
+                            </div>
+
+                            <p>9 years experience · Kannada, English</p>
+                            <p class="rating">★ 4.8 (47) &nbsp;·&nbsp; Companionship · Mobility support</p>
+                            <p class="availability">● Wednesday, 9 am–1 pm &nbsp; 2.8 km away</p>
+                        </div>
+
+                        <div class="price-section">
+                            <button class="heart">♡</button>
+                            <h2>₹290 <small>/hr</small></h2>
+                            <p>before service fee</p>
+                            <button class="profile-btn">View profile</button>
+                        </div>
+                    </div>
+                </article>
+
+                <button class="show-more">
+                    Show more care partners
+                </button>
+                </div>
+
+                <p class="disclaimer">
+                    *Concept profiles, ratings and check statuses are illustrative, not real verification.
+                </p>
+
+            </section>
+        </div>
+
+        <!-- Support Banner -->
+        <!-- <section class="support-banner">
+            <div class="support-icon">♡</div>
+            <div>
+                <h4>Not sure who's the right fit?</h4>
+                <p>Our support team can help you understand care needs and compare your options.</p>
+            </div>
+            <button>Talk to our team</button>
+        </section> -->
+
+    </main>
+    <footer>
+        <p>DaiMaa&nbsp; · &nbsp;Care for the ones who matter.</p>
+        <div>
+            <button>Safety &amp; trust</button><button>Care terms</button><button>Privacy</button><button>Contact
+                support</button>
+        </div>
+    </footer>
+    <!-- <script type="module" src="/src/main.js"></script> -->
+</body>
+
+</html>
