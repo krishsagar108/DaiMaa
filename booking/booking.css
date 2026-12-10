@@ -34,12 +34,12 @@ header {
 }
 
 .brand {
-    font: 600 30px "Playfair Display";
+    font: 600 30px / 1.5 "Lora SemiBold", Lora, serif !important;
     color: var(--green);
     text-decoration: none;
 }
 
-.brand span {
+.brand > span:first-child {
     font: 38px Arial;
 }
 
