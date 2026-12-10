@@ -1,0 +1,564 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap");
+
+:root {
+    --ink: #294238;
+    --green: #386b50;
+    --muted: #747d74;
+    --bg: #f8f7f2;
+    --line: #dfe2da;
+    --pale: #eaf0e7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font:
+        13px "DM Sans",
+        Arial,
+        sans-serif;
+}
+
+header {
+    height: 88px;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    padding: 0 4.5%;
+    gap: 38px;
+}
+
+.brand {
+    font: 600 30px "Playfair Display";
+    color: var(--green);
+    text-decoration: none;
+}
+
+.brand span {
+    font: 38px Arial;
+}
+
+.user {
+    margin-left: auto;
+}
+
+.user i {
+    background: #f0ece2;
+    border-radius: 50%;
+    padding: 11px 13px;
+    font-style: normal;
+}
+
+nav {
+    display: flex;
+    gap: 6px;
+    margin: auto;
+}
+
+nav a {
+    padding: 14px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #687269;
+}
+
+nav .active {
+    background: #e9f0e8;
+    color: var(--green);
+    font-weight: 700;
+}
+
+main {
+    max-width: 1312px;
+    margin: auto;
+    padding: 29px 0 40px;
+}
+
+.crumb {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 24px;
+}
+
+.intro small {
+    font-size: 10px;
+    color: var(--green);
+    font-weight: 700;
+}
+
+.intro h1 {
+    font: 600 38px "Playfair Display";
+    margin: 10px 0 0;
+}
+
+.steps {
+    display: flex;
+    gap: 22px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.steps b {
+    border: 1px solid var(--green);
+    padding: 7px 12px;
+    border-radius: 20px;
+    color: var(--green);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: minmax(0, 876px) 408px;
+    gap: 28px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 24px;
+}
+
+.caregiver {
+    height: 104px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.caregiver img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+}
+
+.caregiver h2,
+.card h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.caregiver p,
+.summary p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.rate {
+    margin-left: auto;
+    text-align: right;
+}
+
+.rate strong {
+    display: block;
+    color: var(--green);
+    font-size: 17px;
+}
+
+.rate a,
+.care h2 a,
+.change a {
+    display: block;
+    color: var(--green);
+    font-size: 12px;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+.choose {
+    margin-top: 20px;
+}
+
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.plans button {
+    position: relative;
+    text-align: left;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 17px 15px;
+    color: var(--ink);
+    font: inherit;
+}
+
+.plans .selected {
+    border-color: var(--green);
+    background: var(--pale);
+}
+
+.plans b,
+.plans small {
+    display: block;
+}
+
+.plans small {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 9px;
+}
+
+.plans em {
+    position: absolute;
+    right: 14px;
+    top: 17px;
+    color: var(--green);
+    font-style: normal;
+}
+
+.schedule {
+    border-top: 1px solid var(--line);
+    margin-top: 20px;
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 30px;
+}
+
+.calendar h2 {
+    font-size: 20px;
+}
+
+.calendar h2 span {
+    float: right;
+    color: var(--green);
+    font-size: 16px;
+}
+
+.week {
+    color: var(--muted);
+    font-size: 10px;
+    word-spacing: 15px;
+    margin: 18px 0;
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 9px;
+    text-align: center;
+    color: var(--muted);
+}
+
+.days i,
+.days b,
+.days strong {
+    font-style: normal;
+    padding: 8px 0;
+    font-weight: 400;
+}
+
+.days b {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.days strong {
+    background: var(--green);
+    color: #fff;
+    border-radius: 50%;
+    font-weight: 600;
+}
+
+.fields h3 {
+    margin: 2px 0 18px;
+}
+
+.fields label {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    margin: 12px 0 7px;
+}
+
+.field {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.field b {
+    float: right;
+    color: var(--green);
+    font-size: 18px;
+}
+
+.available {
+    color: var(--green);
+    font-size: 12px;
+}
+
+.care {
+    margin-top: 20px;
+}
+
+.care h2 a {
+    float: right;
+}
+
+.care-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 25px;
+}
+
+.care-grid p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.care-grid b {
+    color: var(--ink);
+}
+
+.care-grid small {
+    display: block;
+    margin-left: 27px;
+}
+
+.care-grid span {
+    margin-left: 27px;
+}
+
+.care hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 12px 0;
+}
+
+.summary h2 {
+    font-size: 21px;
+}
+
+.summary>p {
+    margin: 26px 0;
+}
+
+.summary>div:not(.upi) {
+    display: flex;
+    justify-content: space-between;
+    margin: 22px 0;
+    color: var(--muted);
+}
+
+.summary b {
+    color: var(--ink);
+}
+
+.summary hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 20px 0;
+}
+
+.summary h3 {
+    font-size: 16px;
+}
+
+.summary h3 strong {
+    float: right;
+    font-size: 24px;
+}
+
+.upi {
+    background: #f7f5f0;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 24px 0;
+}
+
+.upi small {
+    display: block;
+    color: var(--muted);
+    margin: 7px 0 0 30px;
+    font-size: 10px;
+}
+
+.confirm {
+    width: 100%;
+    border: 0;
+    border-radius: 24px;
+    padding: 15px;
+    background: var(--green);
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.summary>small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.change {
+    margin-top: 20px;
+    background: var(--pale);
+    border-radius: 20px;
+    padding: 24px;
+}
+
+.change h3 {
+    margin: 0 0 18px;
+}
+
+.change p {
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.change a {
+    text-decoration: underline;
+}
+
+.help {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.4;
+    margin-top: 20px;
+}
+
+.help b {
+    color: var(--green);
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 25px 4.5%;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer span {
+    float: right;
+}
+
+footer a {
+    color: var(--green);
+    margin-left: 26px;
+}
+
+@media (max-width: 950px) {
+    header {
+        padding: 0 20px;
+    }
+
+    .user {
+        font-size: 0;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        margin: 0 20px;
+    }
+
+    .crumb,
+    .intro {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .intro {
+        display: block;
+    }
+
+    .steps {
+        margin-top: 20px;
+    }
+
+    .schedule {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h1 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 620px) {
+    header {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 12px 18px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 11px;
+    }
+
+    .brand {
+        font-size: 25px;
+    }
+
+    .plans {
+        grid-template-columns: 1fr;
+    }
+
+    .care-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .grid {
+        margin: 0 12px;
+    }
+
+    .crumb,
+    .intro {
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+
+    .caregiver {
+        height: auto;
+    }
+
+    .rate {
+        font-size: 11px;
+    }
+
+    .rate strong {
+        font-size: 14px;
+    }
+
+    footer span {
+        float: none;
+        display: block;
+        margin-top: 10px;
+    }
+
+    footer a {
+        margin: 0 14px 0 0;
+    }
+}
+.mobile-nav{display:none}@media(max-width:620px){body{padding-bottom:72px}.mobile-nav{display:flex;position:fixed;z-index:100;bottom:0;left:0;right:0;height:72px;background:#fff;border-top:1px solid #e2e4da;justify-content:space-around;align-items:center}.mobile-nav a{color:#737d74;text-decoration:none;text-align:center;font-size:22px;line-height:1}.mobile-nav small{display:block;font-size:11px;margin-top:6px}.mobile-nav a.active{color:#386b50;font-weight:700}.mobile-nav a.active small:after{content:'';display:block;width:17px;height:3px;background:#386b50;border-radius:3px;margin:5px auto 0}}

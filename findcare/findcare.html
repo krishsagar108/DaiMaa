@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DaiMaa | Care for the ones who matter</title>
-    <link rel="stylesheet" href="find_care2.css">
+    <title>DaiMaa | Care for the ones who matter</title><script type="module" src="../scripts/worker-navigation.js"></script>
+    <link rel="stylesheet" href="findcare.css">
     <link rel="shortcut icon" href="/assets/logo-2.png" type="image/x-icon">
     <style>
         .nav-item{
@@ -24,7 +24,7 @@
             <span class="icon"><img src="/assets/logo-2.png" alt="" /></span><span>DaiMaa</span>
         </button>
         <nav class="main-nav" aria-label="Main navigation">
-            <a class="nav-item" href="index.html" data-nav="Home">Home</a>
+            <a class="nav-item" href="../index.html" data-nav="Home">Home</a>
             <button class="nav-item active" data-nav="Find care">Find care</button>
             <button class="nav-item" data-nav="Bookings">Bookings</button>
             <button class="nav-item" data-nav="Family care">Family care</button>
@@ -331,7 +331,8 @@
                 support</button>
         </div>
     </footer>
-    <!-- <script type="module" src="/src/main.js"></script> -->
-</body>
+    <!-- Worker cards are connected by worker-navigation.js. -->
+<nav class="mobile-nav"><a class="active" href="../index.html">⌂<small>Home</small></a><a href="../booking/booking.html">▣<small>Bookings</small></a><a href="../familycare/familycare.html">♡<small>Care</small></a><a href="#account">♙<small>Account</small></a></nav></body>
 
 </html>
+
